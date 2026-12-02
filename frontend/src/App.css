@@ -1,0 +1,345 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.portal {
+    min-height: 100vh;
+}
+
+.navbar {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.brand h2 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.brand p {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background: transparent;
+    border: 1px solid #93c5fd;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: #2563eb;
+}
+
+.main-content {
+    max-width: 1250px;
+    margin: 35px auto;
+    padding: 0 20px;
+    min-height: 65vh;
+}
+
+h1 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #1e40af;
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: #334155;
+    margin: 20px 0 15px;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #334155;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    background: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+textarea {
+    min-height: 45px;
+    resize: vertical;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-weight: 600;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.submit-btn {
+    background: #2563eb;
+    color: white;
+    padding: 13px 22px;
+    font-size: 15px;
+}
+
+.submit-btn:hover {
+    background: #1d4ed8;
+}
+
+.message {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.message button {
+    background: transparent;
+    color: #1e40af;
+    font-size: 20px;
+    padding: 0 5px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.stat-box {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.stat-box h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.stat-box p {
+    color: #64748b;
+}
+
+.pending-box {
+    border-color: #f59e0b;
+}
+
+.approved-box {
+    border-color: #16a34a;
+}
+
+.rejected-box {
+    border-color: #dc2626;
+}
+
+.search {
+    width: 100%;
+    margin: 15px 0 20px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 13px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+th {
+    background: #1e40af;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.approve {
+    background: #16a34a;
+    color: white;
+    margin: 3px;
+}
+
+.reject {
+    background: #f59e0b;
+    color: white;
+    margin: 3px;
+}
+
+.delete {
+    background: #dc2626;
+    color: white;
+    margin: 3px;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.approved {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-card {
+    max-width: 700px;
+    margin: auto;
+}
+
+.status-result {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 25px;
+    line-height: 2;
+}
+
+.status-result .status {
+    margin-left: 5px;
+}
+
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 800px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .main-content {
+        padding: 0 12px;
+        margin: 20px auto;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav button {
+        flex: 1 1 40%;
+    }
+}
